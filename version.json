@@ -1,0 +1,6 @@
+{
+  "version": "2.1.5",
+  "released_at": "2026-12-11",
+  "notes": "تحسين حفظ إجابات TOFAS الظاهرة (Continue Test) لكل الاختبارات مع تسجيل الحالة",
+  "patch_url": "https://raw.githubusercontent.com/Adhamcodeing/qureo-pro-platform/updates/qureo-pro-update-patch.zip"
+}
